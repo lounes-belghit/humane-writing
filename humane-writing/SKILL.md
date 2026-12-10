@@ -1,6 +1,6 @@
 ---
 name: humane-writing
-description: Write or revise prose so it reads like a careful person wrote it: concrete, plain and free of chatbot habits. Use for any drafting, rewriting or 'make this sound less like AI' request, in English, French or Arabic.
+description: Write or revise prose so it reads like a careful person wrote it, concrete, plain and free of chatbot habits. Use for any drafting, rewriting or 'make this sound less like AI' request, in English, French or Arabic.
 ---
 
 # Humane writing
