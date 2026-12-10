@@ -30,7 +30,7 @@ Ask Claude things like:
 
 The checklist is based on Wikipedia's [Signs of AI writing](https://en.wikipedia.org/wiki/Wikipedia:Signs_of_AI_writing) guide (WikiProject AI Cleanup) and on Kobak et al., *Delving into LLM-assisted writing in biomedical publications through excess vocabulary* ([arXiv:2406.07016](https://arxiv.org/abs/2406.07016)).
 
-The section on what human writing does more of is based on published comparisons of human and chatbot texts, linked in [SKILL.md](humane-writing/SKILL.md), and on counts from pre-2022 texts held by the [Internet Archive](https://archive.org).
+The section on what human writing does more of is based on published comparisons of human and chatbot texts, listed in [evidence.md](humane-writing/references/evidence.md), and on counts from pre-2022 texts held by the [Internet Archive](https://archive.org).
 
 ## License
 

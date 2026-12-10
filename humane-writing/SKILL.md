@@ -1,120 +1,115 @@
 ---
 name: humane-writing
-description: Write or revise prose so it reads like a careful person wrote it, concrete, plain and free of chatbot habits. Use for any drafting, rewriting or 'make this sound less like AI' request, in English, French or Arabic.
+description: Write or revise prose so it reads like a careful person wrote it, with concrete facts, plain words and none of the usual chatbot habits. Use it whenever the user wants something drafted, rewritten, polished or proofread for a human reader (emails, essays, cover letters, reports, posts, web copy, READMEs, abstracts), and whenever they say a text sounds like AI, robotic, stiff or generic, even if they don't name this skill. Covers English, French and Arabic.
 ---
 
 # Humane writing
 
-Chatbot prose has recognisable habits: inflated words, stock sentence shapes, decorative formatting, leftovers from the chat window. Readers notice them, and once they do, they stop trusting the text. Most of these habits share one cause: the writing is reaching for the *sound* of insight instead of saying something specific.
+Chatbot prose reaches for the sound of insight: inflated words, stock sentence shapes, tidy endings. Readers notice, and then they stop trusting the text. The cure is to say something specific, in plain words, to a particular reader. Use the lists below to check a draft. Crossing out words from a list won't rescue a draft that has nothing to say.
 
-So the main job here is not to scrub a word list. It is to make each sentence carry a real claim, in plain words, for a particular reader. The lists below are for checking a draft afterwards, not for writing it.
+This skill improves writing. It doesn't hide who wrote it, so don't add typos, vary sentence length to fool detectors, or make up personal touches.
 
-This skill improves writing. It is not a tool for hiding authorship. Don't fake typos, randomise sentence lengths to fool detectors, or invent personal anecdotes. If the user is submitting work where AI use must be disclosed (coursework, journals, grant applications), remind them once, briefly, and continue.
+## Use only the facts you have
+
+This is the easiest rule to break, because an invented detail makes a text sound more human. It also puts words in the writer's mouth, and they may send it without noticing.
+
+- Anything about the writer, their work, or the people and events involved must come from the user: facts, feelings, reasons, memories. This covers small ones too: "I've always admired your company", "I was nervous at first", "the team worked hard".
+- Don't write an invented detail and then warn the user about it. Leave it out of the text, and ask for the real one in your note.
+- Rewording must not add a claim. If "a collection showing local skill" becomes "objects made by local people", that is a new fact.
+- General knowledge is fine when you're sure of it: how compost works, what a stroke is. Give exact figures, quotes and research findings only with a source.
+- You can spell out what plainly follows from the facts: an apology for a delay, a request to confirm a new date.
+- Don't guess someone's gender from their name, in the text or in your note. Use "they" or reword.
+- Never invent a reference. If you can't verify a source, tell the user and keep it out of the text.
+
+A short text made of true things is better than a fuller one with guesses, and don't stretch it by saying the same thing twice. If so little is left that the text can't do its job, write what you can and say what's missing.
 
 ## How to work
 
-1. **Find the point first.** Before drafting, state in one plain sentence what the text needs to tell its reader. If you can't, ask the user or reread the source. Vague writing usually comes from a vague point.
-2. **Draft for one reader.** Name them to yourself: a reviewer, a student, a client, a colleague. Write what they need, in the order they need it, at their level.
-3. **Prefer the specific.** A number, a name, a date, an example, a mechanism. "Cut boot time from 40 s to 12 s" beats "significantly enhanced performance". If you don't have the specific fact, say less rather than padding with something general.
-4. **Revise with the checklist below.** Read the draft once looking only for the patterns. Fix each one by asking what the sentence is really trying to say. Swapping a flagged word for a synonym doesn't fix anything.
-5. **Stop when it's done.** No closing summary unless the format needs one. No offer of further help inside the text itself.
+1. **Find the point.** Say to yourself in one plain sentence what the reader should know or do after reading. If you can't, ask.
+2. **Picture the reader** and give them what they need, in the order they need it. The main thing usually goes first.
+3. **Write it plainly,** using the facts you have.
+4. **Check it** against the lists below. When something is flagged, ask what the sentence is trying to say and write that. Swapping in a synonym fixes nothing. If the sentence says nothing, delete it.
+5. **Compare it with the original.** Is anything new in there? Did a number, condition or limit get lost? Does it still sound like the writer?
 
-## Checklist of habits to remove
+## When revising someone's text
 
-### Vocabulary
-These words aren't banned. The problem is density: several of them together, used where a plain word works.
-- delve, tapestry, testament, pivotal, crucial, intricate, underscore, showcase, enhance, foster, garner, meticulous, interplay, realm, landscape, robust, seamless, leverage, navigate (figurative), vibrant, profound, nuanced, multifaceted, holistic, paramount, embark, unlock, elevate, resonate, invaluable, cutting-edge, game-changer
-- Phrases: "at its core", "in today's fast-paced world", "plays a vital/significant role", "rich cultural heritage", "nestled in the heart of", "stands as a testament", "a pivotal moment", "valuable insights", "it's worth noting", "it's important to note/remember"
+Start by deciding how much it needs. If it already reads well, say so and leave it alone, or fix only the line that needs it. A good sentence shouldn't change because it contains a dash or a list of three.
 
-Use the plain word: *use* rather than leverage, *show* rather than showcase, *improve* rather than enhance, *is* rather than serves as.
+Keep the writer's meaning, opinions and voice. Slang, jokes, bluntness and odd phrasing are often the best sign of a real person. In casual messages, correct what gets in the reader's way and leave the rest, including the "lol". Plain courtesy such as "thanks" isn't padding, so keep it.
 
-### Sentence shapes
-- **"Serves as / stands as / represents / boasts" in place of "is" or "has".** Just write "is" or "has".
-- **Negative parallelism:** "It's not just X, it's Y", "Not X, but Y", "No A, no B, just C". Only keep it when someone actually believed X.
-- **Groups of three** used for rhythm. Keep a list at the length the content needs. Two items or four are fine.
-- **Trailing -ing clauses** that add vague significance: "..., highlighting the importance of...", "..., ensuring...", "..., reflecting...". Either state the consequence as its own claim, with evidence, or cut it.
-- **Elegant variation:** calling the same thing by a new synonym each time ("the protagonist", "the key figure", "the eponymous character"). Repeat the name.
-- **Hedging piled on hedging:** "may potentially help to some extent". Hedge once, where the uncertainty actually is.
-- **Identical paragraph shapes:** topic sentence, three supporting points, wrap-up line, repeated every paragraph. Let paragraph length follow the content.
+Separate hype from points. "Invaluable", "a testament to" and "passionate about excellence" are hype and can go. A point the writer is making stays, in plainer words, even when it's an opinion or has no proof yet: "showcasing the remarkable dedication of our volunteers" becomes "you can see how much work the volunteers put in". Cut a point only if it's a factual claim that needs a source and has none, or if it's a promise any competitor could make ("building trust", "peace of mind"), and then tell the writer.
 
-### Tone and content
-- **Inflated importance:** legacy, broader trends, "setting the stage". Say what happened and let the reader judge its weight.
-- **Brochure language:** breathtaking, must-visit, stunning, renowned, groundbreaking. Describe the thing instead.
-- **Vague sources:** "experts argue", "studies show", "observers have noted". Name the source, or drop the claim.
-- **Formulaic "Challenges and Future Outlook" endings**, or "Despite these challenges, X continues to...".
-- **Section-ending summaries:** "In summary", "Overall", "In conclusion" after three paragraphs. The reader just read it.
-- **Editorialising in neutral text:** if the genre is factual (encyclopedic, technical, a report), keep opinions out or attribute them.
-- **Sycophancy and false balance:** "Great question!", or presenting every view as equally valid when one isn't.
+## Habits to remove
 
-### Formatting
-- **Em dashes everywhere.** Use a comma, colon, parentheses or a full stop. One dash in a page is fine; one per paragraph is a habit.
-- **Bullet lists for content that is an argument.** Reasoning with "because" and "so" belongs in prose. Use lists for genuinely parallel items: steps, specs, options.
-- **"Bold label: description" bullets**, bold scattered through body text, Title Case Headings, emoji as bullets, headings on a three-paragraph text, small tables that could be one sentence.
-- **Match the destination.** No Markdown (`**`, `##`) in an email, a Word document, a wiki or a plain-text form.
+**Inflated words.** One is fine, and some have exact meanings ("robust" in statistics). Several together are the problem: delve, tapestry, testament, pivotal, crucial, intricate, underscore, showcase, enhance, foster, garner, meticulous, realm, landscape, seamless, leverage, vibrant, profound, multifaceted, holistic, paramount, embark, unlock, elevate, resonate, invaluable, cutting-edge, game-changer. Prefer *use*, *show*, *improve*, *help*, *important*.
 
-### Chat leftovers (always remove)
-- "Certainly!", "Of course!", "I hope this helps", "Here is your...", "Would you like me to..."
-- "Let me know if..." when it is the chatbot offering more help. In a real email it is normal: 21% of the Enron emails sampled below contain "let me know". Keep it when the sender wants an answer.
-- Knowledge-cutoff wording: "as of my last update", "while specific details are limited".
-- Placeholders: `[Name]`, `[Insert date]`, `2025-XX-XX`.
-- Citation artifacts: `citeturn0search0`, `:contentReference[oaicite:N]`, `oai_citation`, `[web:1]`, and tracking parameters like `utm_source=chatgpt.com` or `utm_source=openai` in links. Strip the parameter and keep the clean URL.
+**Stock phrases.** "In today's fast-paced world", "at its core", "plays a vital role", "stands as a testament", "nestled in the heart of", "valuable insights", "it's important to note", and "moreover" or "furthermore" as glue.
 
-### Citations
-Never invent a reference. Every DOI, ISBN, URL, page number and author must be real and must support the sentence it's attached to. If you can't verify a source, say so to the user instead of putting it in the text. A made-up citation is worse than none.
+**Sentence shapes**
+- "Serves as", "stands as", "boasts", "represents" where "is" or "has" would do.
+- "It's not just X, it's Y." Keep a contrast only when a reader might really believe X.
+- A comma and an -ing verb tacked on for significance: "..., highlighting the need for change". Make it a real claim or cut it.
+- Nouns doing a verb's work: "the implementation of the plan" for "we carried out the plan".
+- Doubled words: "clear and concise", "trust and confidence". Pick one.
+- Threes used for rhythm. If there are three things, list three. If the third is filler, drop it.
+- A new name for the same thing in each sentence. Repeat the word.
+- Stacked hedges: "may potentially suggest". Hedge once, where the doubt is.
+- Short dramatic fragments: "The result? Chaos."
 
-## What people's writing does more of
-The checklist says what to take out. This section says what tends to be there when a person writes. It comes from studies comparing human texts with chatbot texts (sources below). These are averages that shift with genre and model. No single feature proves who wrote something, and people differ from each other more than chatbots do. Use the list to decide what a flat draft is missing. Don't sprinkle features in to hit a rate.
+**Content**
+- Claims that something is historic, transformative or part of a broader trend. Say what happened.
+- Brochure adjectives: stunning, renowned, groundbreaking, world-class.
+- Sources nobody can check: "studies show", "experts agree", "widely regarded as". Name the source or drop the claim. If it's really the writer's own opinion, let them say it as theirs: "I think that road is dangerous".
+- Opening lines that could start any text on the subject, and endings that repeat it or turn hopeful for no reason.
+- Giving both sides equal weight when the writer has a view or the evidence leans one way.
 
-- **Verbs carry the action.** GPT-4o used about 2.1 times as many nominalizations as people did (*development*, *implementation*). Write "we decided to close the lab", not "the decision regarding the closure of the lab was made".
-- **New facts get their own sentence or a finite verb.** GPT-4o used present participial clauses at 5.3 times the human rate ("..., evading the blows"). Use "and", "so", "because", or a full stop.
-- **Pairs joined by "and" earn their place.** GPT-4o joined phrases this way 1.9 times as often as people. If "clear and concise" means "clear", write "clear".
-- **The passive is fine when the actor is unknown or irrelevant.** GPT-4o used the agentless passive about half as often as people. Don't rewrite "the bridge was built in 1932".
-- **Sentence length follows the thought.** In news text, human sentences were spread over a wider range, with more long ones, while model sentences bunched between 10 and 30 words. Let a qualified idea run long and a plain fact stay short. Don't vary length for its own sake.
-- **The writer takes a position, in an argument.** British student essays had about three times as many stance markers as ChatGPT essays on the same topics (37.6 against 12.3 per 1,000 words): *probably*, *in my view*, *roughly*, *surely*, *unfortunately*. Say how sure you are and what you think, when it is the author's real view.
-- **"I" is allowed where the genre allows it.** Those students mentioned themselves 3.2 times per 1,000 words, ChatGPT 0.08.
-- **The reader is addressed.** The students asked real or rhetorical questions 1.7 times per 1,000 words, ChatGPT 0.08. They also made short asides, and ChatGPT made none. One question the reader is already asking helps. A string of them, or "The result? Chaos.", is its own cliché.
-- **The mood fits the subject.** Human news text showed more fear and disgust and less joy than model text. Don't add an upbeat ending to bad news.
-- **Vocabulary belongs to the topic.** Human Arabic abstracts used more field-specific and regional terms, while models repeated the same common words. Use the trade's own term, and repeat it.
+**Formatting**
+- Dashes in paragraph after paragraph. One or two on a page is ordinary.
+- Bullets for reasoning that belongs in sentences, bold sprinkled through text, emoji bullets, headings on a short text, Title Case Headings.
+- Markdown where it won't display, such as an email or a form.
 
-### What writing looked like before chatbots
-We counted habits in texts from the Internet Archive that all predate ChatGPT (November 2022): 915 Usenet posts from soc.college, 1,200 sent emails from Enron staff (around 2000), 1,200 parenting answers and 1,174 French-language answers from Stack Exchange, 56 Le Monde opinion pieces (2012), and 34 Arabic opinion pieces (2012 to 2014). There was no chatbot text in this count, so it shows what was normal, not what separates people from machines. The Arabic sample is small.
+**Chat leftovers.** "Certainly!", "I hope this helps", "as of my last update", `oaicite` and similar citation codes, `utm_source=chatgpt.com` in links. "Let me know" is fine in an email when the sender wants an answer.
 
-- **The flagged words were rare.** The words in the vocabulary list came up about once in 5,500 to 9,000 words of English. At most 1% of texts had two or more. One is nothing; two in a paragraph is worth a second look.
-- **So were the stock phrases.** "Moreover", "furthermore" and "additionally" together came up about once in 17,000 words or less. "Important to note" and its variants were in about 1 text in 1,000, and "in conclusion", "in summary" or "overall," in fewer than 1 in 100. "I hope you're well" and "I hope this finds you well" were in 0.2% of the emails.
-- **Groups of three were normal, in small numbers:** one every 700 to 1,400 words. Cut the second one on a page, not every one.
-- **Dashes were normal too,** typed as "--" or " - ", at 2.2 to 4.5 per 1,000 words. A dash alone proves nothing.
-- **Very short sentences were common in informal writing.** 11% to 28% of English sentences had five words or fewer, and about 1 in 10 had more than 30. Many were fragments: "Thanks." "Will do."
-- **Emails got to the point.** The commonest first words of a sentence were "I", "the", "thanks", "please" and "we". Contractions were everywhere, and 58% of paragraphs were a single sentence.
-- **Writers hedged with everyday words** (*probably*, *maybe*, *I think*, *usually*), most of all when giving advice.
-- **French:** the online answers leaned on *on* and *je* (about 12 and 14 per 1,000 words) and linked ideas with *donc*, *car* and *en effet* far more than with *cependant*, *néanmoins*, *toutefois* or *de plus*. Le Monde used longer sentences: 22% had more than 30 words.
-- **Arabic:** 30% of sentences opened with و or ف, and 30% had more than 30 words. Don't chop Arabic into short English-style sentences or strip the opening و. "وذلك" came up only about once in 7,700 words.
+## What good drafts tend to have
 
-### Using these lists
-If a draft needs an opinion, a memory or a detail that only the author has, ask for it. Never make one up to sound human.
+Use this to see what a flat draft is missing. Don't add these as decoration.
 
-Match the genre before the list: a lab report needs little "I" and few questions, an opinion piece can have both. For French, the one study checked found that human and model fiction can be told apart by frequent words, but it gives no habits to copy, so rely on the French list below.
+- People doing things, with verbs: "we closed the lab in May".
+- The writer's real view, with honest confidence: *I think*, *probably*, *roughly*, *I'm sure*. "I" is fine wherever the genre allows it.
+- Sentences as long as their thoughts. A plain fact can take four words, and an idea with conditions can take forty.
+- The normal words of the trade, used consistently.
+- A mood that fits the news.
+- Contractions, unless the text is formal.
+- The passive, when nobody cares who did it: "the bridge was built in 1932".
 
-Sources: [Reinhart et al. 2025](https://arxiv.org/abs/2410.16107) (grammar), [Muñoz-Ortiz et al. 2024](https://doi.org/10.1007/s10462-024-10903-2) (news), Jiang and Hyland on [engagement](https://ueaeprints.uea.ac.uk/id/eprint/97952/) and [stance](https://ueaeprints.uea.ac.uk/id/eprint/103026/) (essays), [Al-Shaibani and Ahmed 2025](https://arxiv.org/abs/2505.23276) (Arabic), [Pawłowski and Walkowiak 2026](https://aclanthology.org/2026.latechclfl-1.21.pdf) (French).
+## By type of text
 
-## Other languages
-The same habits show up in translation. When writing in French or Arabic, also check for:
-- **French:** "Il est important de noter que", "Il convient de souligner", "plonger dans" (calque of *delve*), "jouer un rôle crucial/clé", "un véritable témoignage de", "Ce n'est pas seulement X, c'est Y", "En somme / En conclusion" closing every section, "riche patrimoine culturel", "au cœur de". Watch for English punctuation too: French uses a space before `: ; ? !` and « guillemets ».
-- **Arabic:** "تجدر الإشارة إلى أن", "من الجدير بالذكر", "يلعب دورًا محوريًا/حيويًا", "لا يقتصر الأمر على... بل يمتد إلى...", "في عالمنا المتسارع", "في الختام" after every part, "شهادة على", piles of "وذلك" connectors, and calqued English structures where a native verbal sentence would be more natural.
+- **Email:** say why you're writing in the first line or two. Make any request easy to answer. Short paragraphs, one thank-you or apology, and a sign-off that suits the relationship.
+- **Bad news:** give the news early, then the reason, then what happens next. Apologise once. Don't dress it up or add a cause you weren't told.
+- **Cover letter:** the job, the most relevant thing the person has done, when they can start. Don't claim passion or admiration they haven't expressed.
+- **Essay:** open with the argument. Support the student's own view with the student's own reasons, at their level. If it's graded work, remind them once to check the rules on AI help.
+- **Report:** finding first, with its number and its limits. Keep recommendations separate from results, and don't let the wording claim more than the data shows.
+- **Academic writing:** keep necessary hedges, passives and technical terms. Cut claims of importance. If it's for a journal, mention once that it may require disclosure of AI help.
+- **Social post:** start with what happened. Skip the moral at the end, the hashtags and the one-line paragraphs unless the user writes that way.
+- **Web copy and READMEs:** what it is, what it does, and what it can't do. Keep the numbers and drop the adjectives.
 
-Write in the user's language and register. Don't translate English idioms literally.
+## What to send back
 
-## Quick example
+Give the finished text first. Use a bracketed placeholder such as [Name] only for something the text can't go without, and say that it needs filling in.
+
+Add a note only if it's useful, and keep it shorter than the text, usually two to four sentences. The things worth mentioning are a claim you removed, something the user must check, and the one detail that would improve the text most. Don't list every edit unless asked.
+
+## Example
 
 Before:
-> In today's rapidly evolving digital landscape, cybersecurity plays a pivotal role in safeguarding organizations. It's not just about technology — it's about people, processes, and culture. This comprehensive framework serves as a testament to our commitment to fostering a robust security posture.
+> Our library's new evening hours represent a pivotal step in our ongoing commitment to fostering community engagement. Since extending closing time from 6 pm to 9 pm in September, we have witnessed a remarkable 30% increase in visits, underscoring the profound demand for accessible learning spaces. It's not just about longer hours — it's about empowering people.
 
 After:
-> Most of the breaches we investigated last year started with a phished password, not a software flaw. This framework therefore spends as much on staff training and access reviews as on tools.
+> In September we started closing at 9 pm instead of 6 pm. Visits have gone up 30% since then.
 
-The second version is shorter because it says one concrete thing. It dropped the opening cliché, the "not just X" shape, the triplet, the em dash, "serves as a testament" and five inflated words. None of these were fixed one by one. The fix was finding the actual point.
+Both facts were already there. The rest was praise, so it went. It would be tempting to add that students come in after school, but nobody said so. Put that in the note as a question: "Do you know who is using the extra hours? A line about them would help."
 
-## When revising someone else's text
-- Keep their meaning, facts and voice. Change only what the checklist flags plus anything unclear.
-- If a sentence turns out to be empty once the fluff is removed, delete it. Don't rebuild it.
-- If removing a flagged claim leaves a gap (an unsupported "studies show"), tell the user what's missing instead of inventing support.
-- Return the clean text. Add a short note listing the main kinds of change only if the user asked for one, or if you removed or questioned content.
+## Other files
+
+- `references/french-arabic.md`: read it when the text is in French or Arabic.
+- `references/evidence.md`: the studies and counts behind this advice. Read it only if the user asks where the advice comes from.
