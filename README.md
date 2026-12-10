@@ -1,0 +1,35 @@
+# humane-writing
+
+A Claude skill that writes and revises prose so it reads like a careful person wrote it: concrete, plain, and free of the habits that make chatbot text easy to spot (inflated vocabulary, "it's not just X, it's Y", rule-of-three lists, em-dash overuse, chat leftovers, fake citations).
+
+It works in English, French and Arabic.
+
+The skill fixes the writing, not the authorship: it does not add fake typos, invent anecdotes or try to fool AI detectors. If your institution requires you to disclose AI use, you still should.
+
+## Install
+
+**Claude.ai / Claude desktop app**
+1. Download this repository as a ZIP, or zip the `humane-writing/` folder alone.
+2. Upload the zip in the Skills section of Claude's settings.
+
+**Claude Code**
+```bash
+git clone https://github.com/lounes-belghit/humane-writing.git
+mkdir -p ~/.claude/skills
+cp -r humane-writing/humane-writing ~/.claude/skills/
+```
+
+## Use
+
+Ask Claude things like:
+- "Rewrite this paragraph so it sounds less like AI."
+- "Draft a LinkedIn post about my new job, in plain language."
+- "Révise cet e-mail pour qu'il soit plus naturel."
+
+## Sources
+
+The checklist is based on Wikipedia's [Signs of AI writing](https://en.wikipedia.org/wiki/Wikipedia:Signs_of_AI_writing) guide (WikiProject AI Cleanup) and on Kobak et al., *Delving into LLM-assisted writing in biomedical publications through excess vocabulary* ([arXiv:2406.07016](https://arxiv.org/abs/2406.07016)).
+
+## License
+
+MIT, see [LICENSE](LICENSE).
