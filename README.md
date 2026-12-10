@@ -30,6 +30,19 @@ Ask Claude things like:
 - "Draft a LinkedIn post about my new job, in plain language."
 - "Révise cet e-mail pour qu'il soit plus naturel."
 
+### Styles
+
+In Claude Code, type `/humane-writing` followed by your text. Add one of these if you want a particular style:
+
+| Say this | You get |
+|---|---|
+| nothing | The default: reason, facts, then what follows |
+| "relaxed" | Casual messages with loose punctuation |
+| "20th century scientist" | Papers, theses and technical reports |
+| "19th century scientist" | Explaining science to the public |
+| "light 19th century style" | Modern words in older, balanced sentences |
+| "full Shakespeare" | Period language, for fun |
+
 ## Sources
 
 The checklist is based on Wikipedia's [Signs of AI writing](https://en.wikipedia.org/wiki/Wikipedia:Signs_of_AI_writing) guide (WikiProject AI Cleanup) and on Kobak et al., *Delving into LLM-assisted writing in biomedical publications through excess vocabulary* ([arXiv:2406.07016](https://arxiv.org/abs/2406.07016)).
