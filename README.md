@@ -2,6 +2,8 @@
 
 A Claude skill that writes and revises prose so it reads like a careful person wrote it: concrete, plain, and free of the habits that make chatbot text easy to spot (inflated vocabulary, "it's not just X, it's Y", tidy summary endings, chat leftovers, fake citations). Dashes and lists of three are fine in normal amounts, and the skill leaves them alone.
 
+By default it builds a text the way the [US Declaration of Independence](https://www.archives.gov/founding-docs/declaration-transcript) does: why you are writing, what you rely on, the facts, then what follows from them, in modern English. Ask for another style if you want one.
+
 It uses only the facts you give it. If something is missing, it asks instead of making it up.
 
 It has been tested in English. It also has advice for French and Arabic, which hasn't been tested yet.

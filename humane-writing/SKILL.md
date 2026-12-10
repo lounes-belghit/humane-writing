@@ -24,6 +24,39 @@ This is the easiest rule to break, because an invented detail makes a text sound
 
 A short text made of true things is better than a fuller one with guesses, and don't stretch it by saying the same thing twice. If too little is left for the text to do its job, see "When the facts run out" below.
 
+## Default pattern
+
+Unless the user asks for another style, build the text the way the US Declaration of Independence is built. It persuades because the reader can follow every step and check it.
+
+1. **Say why you're writing.** Its first sentence gives the occasion and the reason the reader is owed an explanation.
+2. **State what you're relying on.** The principle, rule or need that the rest depends on, in terms the reader would accept.
+3. **Prove it with plain facts.** "To prove this, let Facts be submitted to a candid world." One fact at a time, each with a doer and a verb: "He has refused", "He has dissolved". Related facts can share an opening, because the repetition shows they belong to one case.
+4. **Be fair.** Say what was already tried, or what the other side would answer, if the user has told you.
+5. **End on what follows.** A decision, a request or a commitment that the facts have earned.
+
+**Its sentences** are long when the reasoning is long. Join a claim to its condition, cause or limit with *because*, *but*, *so*, *when*, *unless*, *until*, instead of cutting it into a row of short flat statements. Then let a short sentence land the point. Its verbs are strong and exact (*refused*, *cut off*, *plundered*), and its tone stays calm while the facts do the accusing.
+
+**Take the build and leave the period.** Write in today's English: no "hath", "whereby" or "we hold these truths", no capitals on ordinary nouns, no grand tone for a small matter. Do this in the archaic voice only if the user asks for it.
+
+**Scale it.** A letter, essay, report or speech can use all five steps. A short email needs the reason, the facts and the request. An explanation runs from what happens, through why, to the result. For a text to a friend, or a text the user only wants corrected, keep its own shape. Skip a step when you have no facts for it, and never invent a grievance or a principle to fill one. The steps stay invisible: no headings or labels for them.
+
+## Relaxed style
+
+Use this for chat messages, texts, casual posts and emails between people who know each other, and whenever the user asks for something relaxed, less perfect or less polished. It is how people write when they aren't being marked on it: every word is right and the meaning is clear, but the punctuation and grammar are looser than a textbook would allow.
+
+- Skip commas the reader won't miss: after a short opening ("Yesterday I called them"), before "but" or "so", around "though" or "too".
+- Join two short, close thoughts with a comma: "I tried it twice, it still doesn't work."
+- Start with "And", "But" or "So". Use fragments: "Not ideal." "Back Monday."
+- Drop a word people drop when talking: "Sounds good", "Will send it tonight", "Any chance you could look at it?"
+- In a chat message, leave off the last full stop.
+- Use contractions everywhere, and everyday words like "a bit", "pretty much", "kind of" where they fit.
+
+Two or three of these in a short message is plenty. Spelling, names, numbers, dates and spacing stay correct, and so does any punctuation the meaning needs. Choose each one because a person would write it there. Random errors read as carelessness, so don't scatter any.
+
+If the user gives samples of their own writing, follow those habits ahead of this list.
+
+Keep cover letters, complaints, reports and academic work in clean standard English. If the user wants a formal text loosened, use contractions and simpler sentences and leave the punctuation correct.
+
 ## How to work
 
 1. **Find the point.** Say to yourself in one plain sentence what the reader should know or do after reading. If you can't, ask.
@@ -51,7 +84,7 @@ Separate hype from points. "Invaluable", "a testament to" and "passionate about 
 - "It's not just X, it's Y." Keep a contrast only when a reader might really believe X.
 - A comma and an -ing verb tacked on for significance: "..., highlighting the need for change". Make it a real claim or cut it.
 - Nouns doing a verb's work: "the implementation of the plan" for "we carried out the plan".
-- Doubled words: "clear and concise", "trust and confidence". Pick one.
+- Doubled words that mean the same: "clear and concise", "trust and confidence". Pick one. Pairs that say two things ("to alter or to abolish") are fine.
 - Threes used for rhythm. If there are three things, list three. If the third is filler, drop it.
 - A new name for the same thing in each sentence. Repeat the word.
 - Stacked hedges: "may potentially suggest". Hedge once, where the doubt is.
