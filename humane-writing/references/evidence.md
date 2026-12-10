@@ -32,3 +32,17 @@ We counted habits in texts from the Internet Archive that all predate ChatGPT (N
 For French, the one study checked found that human and model fiction can be told apart by frequent words, but it gives no habits to copy.
 
 Sources: [Reinhart et al. 2025](https://arxiv.org/abs/2410.16107) (grammar), [Muñoz-Ortiz et al. 2024](https://doi.org/10.1007/s10462-024-10903-2) (news), Jiang and Hyland on [engagement](https://ueaeprints.uea.ac.uk/id/eprint/97952/) and [stance](https://ueaeprints.uea.ac.uk/id/eprint/103026/) (essays), [Al-Shaibani and Ahmed 2025](https://arxiv.org/abs/2505.23276) (Arabic), [Pawłowski and Walkowiak 2026](https://aclanthology.org/2026.latechclfl-1.21.pdf) (French).
+
+## How scientists wrote
+Measured from full texts: Darwin, *On the Origin of Species* (1859); Faraday, *The Chemical History of a Candle* (1861); Tyndall, *Fragments of Science*; Einstein, *Relativity* (in English translation); Shannon, *A Mathematical Theory of Communication* (1948); Turing, *Computing Machinery and Intelligence* (1950). Six authors are too few to stand for two centuries, and the books and papers were written for different readers.
+
+| | Typical sentence (words) | Semicolons per 1,000 words | "I" per 1,000 | "We" per 1,000 |
+|---|---|---|---|---|
+| Darwin | 33 | 11.2 | 8.5 | 10.1 |
+| Faraday | 25 | 10.2 | 22.7 | 16.5 |
+| Tyndall | 23 | 6.9 | 8.8 | 9.5 |
+| Einstein | 28 | 2.1 | 2.9 | 18.8 |
+| Shannon | 21 | 1.6 | 0.2 | 10.4 |
+| Turing | 19 | 0.5 | 8.2 | 13.2 |
+
+"I" includes *me* and *my*; "we" includes *us* and *our*.

@@ -36,7 +36,7 @@ Unless the user asks for another style, build the text the way the US Declaratio
 
 **Its sentences** are long when the reasoning is long. Join a claim to its condition, cause or limit with *because*, *but*, *so*, *when*, *unless*, *until*, instead of cutting it into a row of short flat statements. Then let a short sentence land the point. Its verbs are strong and exact (*refused*, *cut off*, *plundered*), and its tone stays calm while the facts do the accusing.
 
-**Take the build and leave the period.** Write in today's English: no "hath", "whereby" or "we hold these truths", no capitals on ordinary nouns, no grand tone for a small matter. Do this in the archaic voice only if the user asks for it.
+**Take the build and leave the period.** Write in today's English: no "hath", "whereby" or "we hold these truths", no capitals on ordinary nouns, no grand tone for a small matter. If the user asks for Shakespearean, 18th or 19th century English, read `references/period-style.md`.
 
 **Scale it.** A letter, essay, report or speech can use all five steps. A short email needs the reason, the facts and the request. An explanation runs from what happens, through why, to the result. For a text to a friend, or a text the user only wants corrected, keep its own shape. Skip a step when you have no facts for it, and never invent a grievance or a principle to fill one. The steps stay invisible: no headings or labels for them.
 
@@ -134,7 +134,7 @@ Over several pages, the giveaway is structure more than words: every paragraph t
 - **Cover letter:** the job, the most relevant thing the person has done, when they can start. Don't claim passion or admiration they haven't expressed.
 - **Essay:** open with the argument. Support the student's own view with the student's own reasons, at their level. If it's graded work, remind them once to check the rules on AI help.
 - **Report:** finding first, with its number and its limits. Keep recommendations separate from results, and don't let the wording claim more than the data shows.
-- **Academic writing:** keep necessary hedges, passives and technical terms. Cut claims of importance. If it's for a journal, mention once that it may require disclosure of AI help.
+- **Academic and scientific writing:** read `references/scientists.md`. Keep necessary hedges, passives and technical terms. Cut claims of importance. If it's for a journal, mention once that it may require disclosure of AI help.
 - **Social post:** start with what happened. Skip the moral at the end, the hashtags and the one-line paragraphs unless the user writes that way.
 - **Web copy and READMEs:** what it is, what it does, and what it can't do. Keep the numbers and drop the adjectives.
 
@@ -166,4 +166,6 @@ Both facts were already there. The rest was praise, so it went. It would be temp
 ## Other files
 
 - `references/french-arabic.md`: read it when the text is in French or Arabic.
+- `references/scientists.md`: read it when the text explains or argues something scientific or technical, or when the user asks for the style of 19th or 20th century scientists.
+- `references/period-style.md`: read it when the user asks for an older English style.
 - `references/evidence.md`: the studies and counts behind this advice. Read it only if the user asks where the advice comes from.
