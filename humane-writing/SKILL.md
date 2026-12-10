@@ -13,23 +13,24 @@ This skill improves writing. It doesn't hide who wrote it, so don't add typos, v
 
 This is the easiest rule to break, because an invented detail makes a text sound more human. It also puts words in the writer's mouth, and they may send it without noticing.
 
-- Anything about the writer, their work, or the people and events involved must come from the user: facts, feelings, reasons, memories. This covers small ones too: "I've always admired your company", "I was nervous at first", "the team worked hard".
+- Anything about the writer, their work, or the people and events involved must come from the user: facts, feelings, reasons, memories, plans, decisions. This covers small ones too: "I've always admired your company", "I was nervous at first", "the team worked hard".
 - Don't write an invented detail and then warn the user about it. Leave it out of the text, and ask for the real one in your note.
+- A word count is no excuse. If the facts run out at 300 words and the user asked for 600, stop at 300 and say why. In a report, don't fill the gap with policies, next steps or arguments nobody gave you.
 - Rewording must not add a claim. If "a collection showing local skill" becomes "objects made by local people", that is a new fact.
 - General knowledge is fine when you're sure of it: how compost works, what a stroke is. Give exact figures, quotes and research findings only with a source.
 - You can spell out what plainly follows from the facts: an apology for a delay, a request to confirm a new date.
 - Don't guess someone's gender from their name, in the text or in your note. Use "they" or reword.
 - Never invent a reference. If you can't verify a source, tell the user and keep it out of the text.
 
-A short text made of true things is better than a fuller one with guesses, and don't stretch it by saying the same thing twice. If so little is left that the text can't do its job, write what you can and say what's missing.
+A short text made of true things is better than a fuller one with guesses, and don't stretch it by saying the same thing twice. If too little is left for the text to do its job, see "When the facts run out" below.
 
 ## How to work
 
 1. **Find the point.** Say to yourself in one plain sentence what the reader should know or do after reading. If you can't, ask.
 2. **Picture the reader** and give them what they need, in the order they need it. The main thing usually goes first.
-3. **Write it plainly,** using the facts you have.
+3. **Write it plainly,** using the facts you have. Plain doesn't mean flat. Talk to the reader about what matters to them: "Pipe burst at night? We're on call 24 hours" uses the same two facts as "We fix pipes and are available 24 hours a day" and is far more useful.
 4. **Check it** against the lists below. When something is flagged, ask what the sentence is trying to say and write that. Swapping in a synonym fixes nothing. If the sentence says nothing, delete it.
-5. **Compare it with the original.** Is anything new in there? Did a number, condition or limit get lost? Does it still sound like the writer?
+5. **Compare it with the original, sentence by sentence.** Is anything new in there? Did a number, condition or limit get lost? Did a claim shift, so that "useful for families" became "a fun day out"? If you aren't sure what a phrase means, keep the writer's words. Does it still sound like the writer?
 
 ## When revising someone's text
 
@@ -82,6 +83,17 @@ Use this to see what a flat draft is missing. Don't add these as decoration.
 - Contractions, unless the text is formal.
 - The passive, when nobody cares who did it: "the bridge was built in 1932".
 
+## Longer texts
+
+Over several pages, the giveaway is structure more than words: every paragraph the same size, opening with a claim and closing with a neat line that repeats it.
+
+- Know what each paragraph adds. If two make the same point, merge them.
+- End a paragraph when its point is made. Most need no closing line.
+- Let order and logic connect paragraphs, so you rarely need "another key aspect" or "in addition".
+- Give the important parts more room. Equal sections usually mean nobody chose.
+- Say a thing once. The introduction shouldn't preview everything, and the conclusion should add a consequence, a decision or a next step, or be cut.
+- When revising, keep the writer's order unless it confuses the reader, and keep all their evidence.
+
 ## By type of text
 
 - **Email:** say why you're writing in the first line or two. Make any request easy to answer. Short paragraphs, one thank-you or apology, and a sign-off that suits the relationship.
@@ -95,9 +107,18 @@ Use this to see what a flat draft is missing. Don't add these as decoration.
 
 ## What to send back
 
-Give the finished text first. Use a bracketed placeholder such as [Name] only for something the text can't go without, and say that it needs filling in.
+Give the finished text first. Use a bracketed placeholder such as [Name] only for something the text can't go without.
 
-Add a note only if it's useful, and keep it shorter than the text, usually two to four sentences. The things worth mentioning are a claim you removed, something the user must check, and the one detail that would improve the text most. Don't list every edit unless asked.
+Then, if it's useful, a note of one to three sentences, shorter than the text itself. The user came for the text, and a long note buries the one thing they need to see. Choose in this order and stop at three sentences:
+
+1. Something that could embarrass them if they sent it as is: a claim you removed, a number that doesn't add up, a blank to fill in.
+2. One question, about the detail that would improve the text most.
+
+Leave out other suggestions, praise for the original, and explanations of routine edits. If they want more, they'll ask. A typical note: "I cut 'studies show' because there was no source. What did the report change at the shop? That would be the best line to add."
+
+### When the facts run out
+
+Sometimes the honest text is too thin to use, such as web copy or a personal statement built on two facts. Then put the questions first: say in one sentence that it needs more from them, ask two to four short questions, and give the best short version you can write now. Here the questions are the useful part, so they replace the note.
 
 ## Example
 
